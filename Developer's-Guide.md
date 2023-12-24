@@ -1,10 +1,27 @@
 # Developer's Guide
 
+## Glossary
+
+**Georeferencing raster data/images** and
+**remote-sensing image registration/image alignment**
+are interchangeable terms.
+
+**Feature-based remote-sensing image registration** uses computer vision
+feature detection and matching to align images.
+
+**Multi-modal remote-sensing (MMRS) image registration:**
+Aligning geographic images taken with two different methods or instruments. 
+[Zhang+2021](https://doi.org/10.3390/rs13245128) provide a good review.
+
 ## Current Status
 
-## Next Steps
+Feature-based georeferencing is implemented.
 
-### The Problem with Feature-Extrapolation Georeferencing
+### Sequential Georeferencing
+
+The mosaicking process is currently done by "sequential georeferencing".
+
+### The Problem with Sequential Georeferencing
 
 The main blocker to progress is the propagation of small errors in the
 georeferencing process.
@@ -59,3 +76,5 @@ In NITELite images $1 {\rm px} \approx 5 {\rm m}$,
 so a $1 {\rm px}$ error in the anchor points produces
 a $\approx 0.5 {\rm km}$ error in the georeferences estimated
 from the features!
+
+## Next Steps
