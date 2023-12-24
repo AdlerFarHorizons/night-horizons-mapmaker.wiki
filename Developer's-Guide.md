@@ -4,6 +4,8 @@
 
 ## Next Steps
 
+### The Problem with Feature-Extrapolation Georeferencing
+
 The main blocker to progress is the propagation of small errors in the
 georeferencing process.
 These include both small errors in the original human-referenced training data,
@@ -51,9 +53,9 @@ $\mid \vec g_2 - \vec p_2 \mid
 = \frac{d_{02}}{d_{01}} \mid \vec g_1 - \vec p_1 \mid$
 
 $\epsilon_2 = \frac{d_{02}}{d_{01}} \epsilon_1
-= \frac{1200 {\rm \,px}}{10 {\rm \,px}} \times 1 {\rm \,px} = 120 {\rm \,px}$
+= \frac{1200 {\rm px}}{10 {\rm px}} \times 1 {\rm px} = 120 {\rm px}$
 
-In NITELite images $1 {\rm \,px} \approx 5 {\rm \,m}$,
-so a $1 {\rm \,px}$ error in the anchor points produces
-a $\approx 0.5 {\rm \,km}$ error in the georeferences estimated
+In NITELite images $1 {\rm px} \approx 5 {\rm m}$,
+so a $1 {\rm px}$ error in the anchor points produces
+a $\approx 0.5 {\rm km}$ error in the georeferences estimated
 from the features!
