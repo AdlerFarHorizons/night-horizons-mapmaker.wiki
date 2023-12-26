@@ -15,13 +15,23 @@ Aligning geographic images taken with two different methods or instruments.
 
 ## Current Status
 
-Feature-based georeferencing is implemented.
+### MMRS vs Sequential Georeferencing
 
-### Sequential Georeferencing
+MMRS image registration is challenging,
+and we can anticipate it being especially challenging for night-vs-day images,
+given the strong differences between the two.
+Subsequently we implemented feature-based sequential georeferencing.
+In feature-based sequential georeferencing we iteratively align images
+based on features in overlapping images, 
+using a set of manually-referenced images as a starting point.
+This allows us to use humans to do the complicated process of MMRS
+for a few images, and extrapolate from the results.
+At the same time, much of the infrastructure for sequential georeferencing
+is reusable for general-purpose MMRS.
+This is good because, as it turns out,
+sequential georeferencing has a limit on how accurate it can be.
 
-The mosaicking process is currently done by "sequential georeferencing".
-
-### The Problem with Sequential Georeferencing
+### The Limits of Sequential Georeferencing
 
 The main blocker to progress is the propagation of small errors in the
 georeferencing process.
@@ -40,7 +50,7 @@ of the image, $d_{02} \sim 1200$ pixels.
 
 During geo-referencing we aim to produce an accurate estimate of all points.
 We will refer to our geo-referenced estimates of $\vec p_i$ as $\vec g_i$.
-In feature-extrapolation georeferencing we match some features to an existing
+In feature-based sequential georeferencing we match some features to an existing
 referenced image, and then use the position of those "anchor" features
 to estimate the position of other features.
 In other words, in our example if we estimate $\vec g_0$ and $\vec g_1$ by
