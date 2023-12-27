@@ -5,6 +5,8 @@
 **Georeferencing raster data/images** and
 **remote-sensing image registration/image alignment**
 are interchangeable terms.
+A good overview is available
+[by Jacqueline Le Moigne at Goddard.](https://core.ac.uk/reader/161999600)
 
 **Feature-based remote-sensing image registration** uses computer vision
 feature detection and matching to align images.
