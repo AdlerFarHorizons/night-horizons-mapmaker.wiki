@@ -89,4 +89,18 @@ so a $1 {\rm px}$ error in the anchor points produces
 a $\approx 0.5 {\rm km}$ error in the georeferences estimated
 from the features!
 
+## Alternatives
+
+An alternative is if we used IMU pointings with high precision.
+Challenges to assess in the analysis (assuming high precision IMU pointings):
+- Curvature of the earth
+- Highly-accurate locations of pixels relative to center of camera
+    - Curvature
+    - Camera shape
+- Ensure time matchup between IMU and GPS is sufficient
+- Identify the IMU data product we need
+- Identify images anticipated to be inavlid, based on the camera angle
+
+
+
 ## Next Steps
